@@ -28,10 +28,15 @@ st.set_page_config(
 # ─── Custom CSS ───
 st.markdown("""
 <style>
-        /* Main background */
+         /* Main background */
     .stApp {
         background: linear-gradient(135deg, #ffd1dc, #ffe4ec, #ffb6c1);
-        color: #3d1c2e;
+        color: #000000;
+    }
+
+    /* Ensure all standard text is black */
+    .stApp p, .stApp span, .stApp label, .stApp li, .stApp div {
+        color: #000000;
     }
 
     /* Chat message styling */
@@ -40,7 +45,11 @@ st.markdown("""
         margin-bottom: 8px !important;
         padding: 12px 16px !important;
         background-color: rgba(255, 255, 255, 0.75) !important;
-        color: #3d1c2e !important;
+        color: #000000 !important;
+    }
+
+    .stChatMessage p {
+        color: #000000 !important;
     }
 
     /* Title glow */
@@ -63,7 +72,7 @@ st.markdown("""
 
     .subtitle {
         text-align: center;
-        color: #7a3e58;
+        color: #000000 !important;
         font-size: 1rem;
         margin-top: 0;
         margin-bottom: 1.5rem;
@@ -72,7 +81,14 @@ st.markdown("""
     /* Sidebar styling */
     section[data-testid="stSidebar"] {
         background: linear-gradient(180deg, #ffe4ec, #ffd1dc);
-        color: #3d1c2e;
+        color: #000000;
+    }
+
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] p,
+    section[data-testid="stSidebar"] span {
+        color: #000000 !important;
     }
 </style>
 """, unsafe_allow_html=True)

@@ -28,9 +28,9 @@ st.set_page_config(
 # ─── Custom CSS ───
 st.markdown("""
 <style>
-    /* Main background */
+        /* Main background */
     .stApp {
-         background: linear-gradient(135deg, #ffd1dc, #ffe4ec, #ffb6c1);
+        background: linear-gradient(135deg, #ffd1dc, #ffe4ec, #ffb6c1);
         color: #3d1c2e;
     }
 
@@ -39,6 +39,8 @@ st.markdown("""
         border-radius: 16px !important;
         margin-bottom: 8px !important;
         padding: 12px 16px !important;
+        background-color: rgba(255, 255, 255, 0.75) !important;
+        color: #3d1c2e !important;
     }
 
     /* Title glow */
@@ -46,7 +48,7 @@ st.markdown("""
         text-align: center;
         font-size: 2.5rem;
         font-weight: 800;
-        background: linear-gradient(90deg, #ff6b6b, #ff8e8e, #ffc3a0, #ff6b6b);
+        background: linear-gradient(90deg, #d63384, #e83e8c, #ff4d6d, #d63384);
         background-size: 300% 300%;
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -61,7 +63,7 @@ st.markdown("""
 
     .subtitle {
         text-align: center;
-        color: #b8b8d0;
+        color: #7a3e58;
         font-size: 1rem;
         margin-top: 0;
         margin-bottom: 1.5rem;
@@ -69,12 +71,8 @@ st.markdown("""
 
     /* Sidebar styling */
     section[data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #1a1a2e, #16213e);
-    }
-
-    /* Input box */
-    .stChatInput > div {
-        border-radius: 24px !important;
+        background: linear-gradient(180deg, #ffe4ec, #ffd1dc);
+        color: #3d1c2e;
     }
 </style>
 """, unsafe_allow_html=True)

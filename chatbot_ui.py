@@ -30,7 +30,8 @@ st.markdown("""
 <style>
     /* Main background */
     .stApp {
-        background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+         background: linear-gradient(135deg, #ffd1dc, #ffe4ec, #ffb6c1);
+        color: #3d1c2e;
     }
 
     /* Chat message styling */
